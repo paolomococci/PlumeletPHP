@@ -573,7 +573,7 @@ BEGIN
         SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = v_err_msg;
     END IF;
 
-    -- Retrieve the values ​​prior to any modification.
+    -- Retrieve the values prior to any modification.
     SELECT 
         name,
         description,

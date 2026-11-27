@@ -268,7 +268,7 @@ class WarehouseRepository extends Repository implements RepositoryInterface
     /**
      * findById
      *
-     * Alias ​​for searching by ID.
+     * Alias for searching by ID.
      *
      * @param  mixed $id
      * @return ModelInterface

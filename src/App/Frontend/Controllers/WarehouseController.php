@@ -233,7 +233,7 @@ final class WarehouseController extends Controller implements CrudInterface
                         'datetime'   => $this->datetime->format('l'),
                         'csrf_token' => $token,
                         'errors'     => $errors,
-                        // Passes the already cleaned values ​​so the user does not have to re-enter them.
+                        // Passes the already cleaned values so the user does not have to re-enter them.
                         'form'       => [
                             'name'          => $name,
                             'address'       => $address,
@@ -353,7 +353,7 @@ final class WarehouseController extends Controller implements CrudInterface
                         'datetime'   => $this->datetime->format('l'),
                         'csrf_token' => $token,
                         'errors'     => $errors,
-                        // Passes the already cleaned values ​​so the user does not have to re-enter them.
+                        // Passes the already cleaned values so the user does not have to re-enter them.
                         'form'       => [
                             'id'      => $id,
                             'name'    => $name,

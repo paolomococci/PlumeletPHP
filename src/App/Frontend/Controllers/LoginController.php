@@ -222,7 +222,7 @@ final class LoginController extends Controller
                         'view_title' => 'Register',
                         'csrf_token' => $token,
                         'errors'     => $errors,
-                        // Passes the already cleaned values ​​so the user does not have to re-enter them.
+                        // Passes the already cleaned values so the user does not have to re-enter them.
                         'form'       => [
                             'name'  => $name,
                             'email' => $email,
